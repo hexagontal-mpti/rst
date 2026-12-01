@@ -1,0 +1,6 @@
+# Конфигурация trunk для этого проекта
+[tools]
+# Свежие binaryen (125+) при проверке вывода нового wasm-bindgen требуют
+# нестандартный набор фич и падают ("all used features should be allowed",
+# "memory.fill operations require bulk memory"). Пиннем проверенную версию.
+wasm-opt = "version_121"

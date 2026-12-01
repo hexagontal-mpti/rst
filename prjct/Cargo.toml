@@ -1,0 +1,16 @@
+[package]
+name = "explorer"
+version = "0.1.0"
+edition = "2021"
+description = "Мини-проводник на Rust (egui), компилируемый в WASM"
+
+[dependencies]
+# UI целиком на Rust; на web-цели eframe сам запускает цикл отрисовки в браузере
+eframe = "0.28"
+wasm-bindgen = "0.2"
+wasm-bindgen-futures = "0.4"
+js-sys = "0.3"
+
+[profile.release]
+opt-level = "s"   # компактный WASM
+strip = true
